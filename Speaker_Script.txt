@@ -1,0 +1,25 @@
+GlassSmart AI — Individual Presentation Script (about 4–5 minutes)
+
+Slide 1 — Introduction
+My project is GlassSmart AI. It is a classroom prototype for glass installation and repair businesses. It combines a glass quote calculator with an AI receptionist and an employee availability dashboard.
+
+Slide 2 — Problem
+Customers often need to compare glass choices and understand what affects the price. A business also needs to know whether an employee is free and qualified to handle a quote, repair, or replacement request. Measurements, glass type, quality, labor, and site conditions can all affect the final price.
+
+Slide 3 — Solution
+The customer or employee enters the width, height, and quantity. The calculator converts the measurements into square footage and displays estimated prices for Clear, Tempered, Laminated, and Insulated glass, with Basic, Standard, and Premium sample tiers. A separate AI receptionist predicts whether a written request is a Quote, Repair, or Replacement, then checks employee availability and skills.
+
+Slide 4 — Customers and alternatives
+The intended customers are small and medium glass shops, window companies, storefront installers, and glass repair businesses. Alternatives include phone estimates, spreadsheets, paper quote forms, and existing estimating software. The idea is a business hypothesis; customer interviews and real-world testing would be needed to prove demand.
+
+Slide 5 — How the AI works
+I created 90 fictional request descriptions: 30 Quote, 30 Repair, and 30 Replacement. The program uses an 80/20 stratified train-test split. TF-IDF converts text into numerical features, and Logistic Regression learns patterns from the training examples. The app reports the actual test accuracy from the running model. Separate rules check employee status, request acceptance, and skills.
+
+Slide 6 — Demonstration
+I can enter a sample window size, such as 36 inches wide by 48 inches high, and select the number of panels. The app calculates square footage and compares the different glass types and quality tiers. Then I can type a customer request and show its predicted category and suggested available employee.
+
+Slide 7 — Testing and limitations
+The prices are illustrative classroom assumptions, not real supplier prices or guaranteed quotes. A real business would need to enter its own supplier costs, labor rates, travel charges, taxes, and overhead. Measurements and glass specifications must be checked by a qualified professional. The AI uses a small synthetic dataset and can misclassify unusual requests.
+
+Slide 8 — Business value and next steps
+The potential value is faster preliminary estimates, easier comparison of options, and a clearer view of employee availability. The next steps would be interviewing glass businesses, collecting approved examples, validating pricing assumptions, and testing the workflow with professionals. This project demonstrates Python, data preparation, machine learning, interface design, and basic estimating logic. Thank you.
